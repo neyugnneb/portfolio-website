@@ -17,7 +17,7 @@ export default function Home() {
 
   return (
     <div>
-      <div className="min-h-[60vh] flex flex-col lg:flex-row items-center justify-center px-4">
+      <div className="min-h-[60vh] flex flex-col lg:flex-row items-center justify-center px-4 mb">
         <div className="w-full max-w-[500px] flex flex-col gap-2 leading-tight text-center">
           <h1 className="text-3xl sm:text-4xl lg:text-[50px] font-semibold">Benjamin Nguyen</h1>
           <p className="text-base sm:text-lg lg:text-[20px]">

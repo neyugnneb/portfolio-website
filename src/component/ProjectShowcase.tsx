@@ -12,12 +12,12 @@ export default function ProjectShowcase({ src, name, description, link, children
     return(
         <div className="flex bg-stone-800 transition duration-250 hover:scale-103 hover:shadow-lg/20 hover:shadow-white p-3 sm:p-4 rounded-3xl max-w-[550px]">
             <div className="flex-shrink-0 relative mx-auto sm:mx-0 my-auto">
-                <img alt={name} src={src} className="size-50 sm:size-48 lg:size-[250px] rounded-3xl"></img>
+                <img alt={name} src={src} className="size-40 lg:size-50 rounded-3xl"></img>
                 <div className="absolute top-2 left-2 gap-1 flex flex-wrap">
                     {children}
                 </div>
             </div>
-            <div className="mt-0 sm:mt-0 ml-[10px] flex flex-col">
+            <div className="mt-0 ml-[10px] flex flex-col">
                 <div className="flex-1 flex flex-col justify-center text-center sm:text-left ">
                     <h1 className="text-sm sm:text-2xl lg:text-3xl font-medium text-center">{name}</h1>
                     <h1 className="text-sm sm:text-base lg:text-xl text-neutral-50">{description}</h1>

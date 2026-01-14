@@ -7,11 +7,11 @@ import Skillpill from "../component/Skillpill"
 
 export default function Projects() {
     return (
-        <div className="flex flex-col items-center px-4 sm:px-6">
-            <h1 className="text-3xl sm:text-4xl lg:text-6xl font-semibold">Projects</h1>
+        <div className="flex flex-col items-center px-4 sm:px-6 mb-10">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold">Projects</h1>
             <p className="text-base sm:text-lg lg:text-[20px]">A showcase of my technical projects.</p>
 
-            <div className="grid lg:grid-cols-2 gap-6 mt-6 w-full max-w-6xl justify-center">
+            <div className="grid lg:grid-cols-2 gap-6 mt-6 w-full max-w-6xl pb-10 justify-center">
                 <ProjectShowcase name="3D Voxel Engine" src={voxelengine} link="https://github.com/neyugnneb/VoxelEngine" description="A 3D Voxel Engine 
                     that randomly generates terrain, trees, water, and blocks using Perlin noise. (a fancy way of saying Minecraft)">
                         <Skillpill name="C++"></Skillpill>
