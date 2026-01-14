@@ -1,7 +1,7 @@
 import { useState } from "react";
 import SkillCard from "../component/SkillCard";
 import SocialButton from "../component/SocialButton";
-import resume from "../assets/Resume4.pdf"
+import resume from "../assets/FResume.pdf"
 
 export default function Home() {
   const [highlighted, highlightedLocation] = useState(false);
@@ -17,10 +17,10 @@ export default function Home() {
 
   return (
     <div>
-      <div className="min-h-[60vh] flex items-center justify-center">
-        <div className="w-[500px] flex flex-col gap-2 leading-tight text-center">
-          <h1 className="text-[50px]">Benjamin Nguyen</h1>
-          <p className="text-[20px]">
+      <div className="min-h-[60vh] flex flex-col lg:flex-row items-center justify-center px-4">
+        <div className="w-full max-w-[500px] flex flex-col gap-2 leading-tight text-center">
+          <h1 className="text-3xl sm:text-4xl lg:text-[50px] font-semibold">Benjamin Nguyen</h1>
+          <p className="text-base sm:text-lg lg:text-[20px]">
             I'm a 3rd-year Computer Science and Engineering student, based in
             <span
               className={`transition-colors duration-300 ${
@@ -39,9 +39,9 @@ export default function Home() {
           </div>
         </div>
         <div className="relative">
-          <img alt="ohio" src="/ohio.png" className="size-[200px]"></img>
+          <img alt="ohio" src="/ohio.png" className="w-32 sm:w-40 lg:size-[200px] mx-auto"></img>
           <p
-            className="absolute top-23 left-19 cursor-pointer animate-bounce"
+            className="hidden lg:block absolute top-23 left-19 cursor-pointer animate-bounce"
             onClick={() => flashLocation()}
           >
             📍
@@ -49,9 +49,9 @@ export default function Home() {
         </div>
       </div>
       <div className="flex flex-col items-center justify-center">
-        <h1 className="text-[45px]">Technical Skills</h1>
-        <h1 className="text-[30px]">Languages</h1>
-        <div className="flex">
+        <h1 className="text-2xl sm:text-3xl lg:text-[45px] font-medium text-center">Technical Skills</h1>
+        <h1 className="text-xl sm:text-2xl lg:text-[30px] text-center">Languages</h1>
+        <div className="flex flex-wrap justify-center">
           <SkillCard color="bg-blue-950" name="C++" />
           <SkillCard color="bg-blue-950" name="C" />
           <SkillCard color="bg-blue-950" name="Java" />
@@ -61,8 +61,8 @@ export default function Home() {
           <SkillCard color="bg-blue-950" name="Javascript" />
           <SkillCard color="bg-blue-950" name="Typescript" />
         </div>
-        <h1 className="text-[30px]">Frameworks and Libraries</h1>
-        <div className="flex">
+        <h1 className="text-xl sm:text-2xl lg:text-[30px] text-center">Frameworks and Libraries</h1>
+        <div className="flex flex-wrap justify-center">
           <SkillCard color="bg-indigo-950" name="React" />
           <SkillCard color="bg-indigo-950" name="OpenGL" />
           <SkillCard color="bg-indigo-950" name="PyTorch" />
@@ -71,8 +71,8 @@ export default function Home() {
           <SkillCard color="bg-indigo-950" name="Tailwindcss" />
 
         </div>
-        <h1 className="text-[30px]">Tools and Platforms</h1>
-        <div className="flex">
+        <h1 className="text-xl sm:text-2xl lg:text-[30px] text-center">Tools and Platforms</h1>
+        <div className="flex flex-wrap justify-center">
           <SkillCard color="bg-violet-950" name="Git" />
           <SkillCard color="bg-violet-950" name="GitHub" />
           <SkillCard color="bg-violet-950" name="SQLite" />

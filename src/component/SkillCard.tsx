@@ -155,11 +155,11 @@ export default function SkillCard({ name, color }: { name: IconName; color: stri
         role="img"
         viewBox={name == "Java" ? "0 0 640 640" : "0 0 24 24"}
         xmlns="http://www.w3.org/2000/svg"
-        className="h-16 fill-current text-neutral-50"
+        className="h-10 sm:h-14 lg:h-16 fill-current text-neutral-50"
       >
         {icons[name]}
       </svg>
-      <h1 className="text-xl mt-2">{name}</h1>
+      <h1 className="text-sm sm:text-lg text-neutral-50 mt-2">{name}</h1>
     </div>
   );
 }

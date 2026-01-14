@@ -3,8 +3,8 @@ import { ReactNode } from "react";
 
 function Navbar() {
   return (
-    <nav className="nav">
-      <ul className="flex sticky p-[40px] items-center justify-center text-[16px]">
+    <nav className="">
+      <ul className="flex gap-4 sm:gap-8 px-4 py-6 items-center justify-center text-base">
         <li>
           <Customlink to="/">Home</Customlink>
         </li>
@@ -34,7 +34,7 @@ function Customlink({ to, children }: CustomlinkProps) {
     <NavLink
       to={to}
       className={({ isActive }) =>
-        `ml-[20px] mr-[20px] transition duration-250 text-xl 
+        `text-sm sm:text-base lg:text-lg transition duration-250 
             ${
               isActive
                 ? "text-neutral-50 pointer-events-none cursor-default"
